@@ -1,0 +1,17 @@
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+node_modules/
+*.log
+.env
+.env.local
+
+practice/code-experiments/**/node_modules/
+practice/code-experiments/**/dist/
+practice/code-experiments/**/.next/
+practice/code-experiments/**/build/
+
+*.local.md
+draft-*.md
