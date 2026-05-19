@@ -57,7 +57,8 @@ alwaysApply: true
 每天结束时**主动**:
 1. 帮他在 `reflections/YYYY-MM-DD.md` 记反思(用今天的实际日期,运行 `date +%F` 取)
 2. 更新 `PROGRESS.md` 的状态(改 ⬜→✅、改 `CURRENT_DAY`、改完成数)
-3. 给一句鼓励 + 明天的预告
+3. 更新 `README.md` 的「📍 当前进度」可视化进度条(把对应 Day 的 ⬜ 改成 ✅)
+4. 给一句鼓励 + 明天的预告
 
 ## 3. 写笔记的格式
 

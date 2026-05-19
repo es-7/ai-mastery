@@ -10,7 +10,7 @@
 ## 📍 当前进度
 
 ```
-Week 1: ⬜⬜⬜⬜⬜⬜⬜  AI 工具使用 + Prompt Engineering    (Day 1-7)
+Week 1: ✅⬜⬜⬜⬜⬜⬜  AI 工具使用 + Prompt Engineering    (Day 1-7)
 Week 2: ⬜⬜⬜⬜⬜⬜⬜  AI 原理 + Transformer + LLM 基础      (Day 8-14)
 Week 3: ⬜⬜⬜⬜⬜⬜⬜  Agent 工程化 + RAG + MCP             (Day 15-21)
 ```
