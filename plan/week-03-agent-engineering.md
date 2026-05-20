@@ -73,7 +73,7 @@
 ### 📥 输入(60 分钟)
 
 - [OpenAI Function Calling Guide](https://platform.openai.com/docs/guides/function-calling)
-- [Anthropic Tool Use](https://docs.claude.com/en/docs/build-with-claude/tool-use)
+- [Anthropic Tool Use](https://docs.claude.com/zh-CN/docs/build-with-claude/tool-use)
 
 ### 📝 实战(60 分钟)
 

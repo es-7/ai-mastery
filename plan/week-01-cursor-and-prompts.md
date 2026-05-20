@@ -61,7 +61,7 @@
 
 ### 📥 输入(70 分钟)
 
-主资料:[Anthropic Prompt Engineering Overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview)
+主资料:[Anthropic Prompt Engineering Overview](https://docs.claude.com/zh-CN/docs/build-with-claude/prompt-engineering/overview)
 
 按下面顺序读完:
 1. Overview
@@ -342,7 +342,7 @@
 | 资源 | 链接 |
 |------|------|
 | Cursor Docs | https://cursor.com/docs |
-| Anthropic Prompt Engineering | https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview |
+| Anthropic Prompt Engineering | https://docs.claude.com/zh-CN/docs/build-with-claude/prompt-engineering/overview |
 | Effective Context Engineering | https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents |
 | Building Effective Agents | https://www.anthropic.com/research/building-effective-agents |
 | awesome-cursorrules | https://github.com/PatrickJS/awesome-cursorrules |

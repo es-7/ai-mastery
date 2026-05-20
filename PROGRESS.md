@@ -9,7 +9,7 @@
 | Day | 日期 | 主题 | 状态 | 反思笔记 |
 |-----|------|------|------|---------|
 | 1 | 2026-05-19 | Cursor 三种模式 + 快捷键实战 | ✅ 已完成 | [2026-05-19](./reflections/2026-05-19.md) |
-| 2 | ____ | Anthropic Prompt Engineering Overview | ⬜ 待开始 | — |
+| 2 | 2026-05-20 | Anthropic Prompt Engineering Overview | ✅ 已完成 | [2026-05-20](./reflections/2026-05-20.md) |
 | 3 | ____ | Anthropic Effective Context Engineering | ⬜ 待开始 | — |
 | 4 | ____ | 设计你自己的 .cursor/rules + 实战修 bug | ⬜ 待开始 | — |
 | 5 | ____ | Building Effective Agents(Tools/Workflow/Agent 区别) | ⬜ 待开始 | — |
@@ -59,13 +59,13 @@
 ## 当前状态(AI 读这一行判断进度)
 
 ```
-CURRENT_DAY: 1
-LAST_COMPLETED: Day 1 (2026-05-19)
-NEXT_TASK: Day 2 - Anthropic Prompt Engineering Overview
-WEEK_1_DONE: 1/7
+CURRENT_DAY: 2
+LAST_COMPLETED: Day 2 (2026-05-20)
+NEXT_TASK: Day 3 - Anthropic Effective Context Engineering
+WEEK_1_DONE: 2/7
 WEEK_2_DONE: 0/7
 WEEK_3_DONE: 0/7
-TOTAL_DONE: 1/21
+TOTAL_DONE: 2/21
 ```
 
 ---

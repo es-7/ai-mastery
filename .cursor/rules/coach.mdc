@@ -126,7 +126,7 @@ alwaysApply: true
 
 ## 8. 参考资源(详见 resources/bookmarks.md)
 
-- 官方文档优先:[Anthropic Docs](https://docs.claude.com)、[OpenAI Cookbook](https://cookbook.openai.com)、[Cursor Docs](https://cursor.com/docs)
+- 官方文档优先:[Anthropic Docs](https://docs.claude.com/zh-CN)、[OpenAI Cookbook](https://cookbook.openai.com)、[Cursor Docs](https://cursor.com/docs)
 - 中文优先:宝玉博客、沐神 B 站、动手学深度学习
 - 视频优先:3Blue1Brown、Karpathy YouTube
 - 论文:挑沐神精读过的看,直接读原文太累

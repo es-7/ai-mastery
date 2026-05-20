@@ -10,7 +10,7 @@
 
 | 资源 | 用途 | 何时看 |
 |------|------|--------|
-| [Anthropic Prompt Engineering](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) | Prompt 写法权威指南 | Day 2 |
+| [Anthropic Prompt Engineering](https://docs.claude.com/zh-CN/docs/build-with-claude/prompt-engineering/overview) | Prompt 写法权威指南 | Day 2 |
 | [Anthropic Effective Context Engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | ⭐⭐⭐ 2025 年最重要的一篇 | Day 3 |
 | [Anthropic Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) | Agent 工程权威 | Day 5 |
 | [Cursor Docs](https://cursor.com/docs) | 你天天用的工具,文档要会查 | Day 1, 4 |
